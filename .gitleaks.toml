@@ -1,0 +1,11 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Published development defaults; APP_ENV=production refuses to start with them"
+regexTarget = "match"
+regexes = [
+  '''ZmDfcTF7_60GrrY167zsiPd67pEvs0aGOv2oasOM1Pg=''',
+  '''change-me-to-a-long-random-secret-key-in-production''',
+  '''test-jwt-secret-key-for-pytest-only''',
+]

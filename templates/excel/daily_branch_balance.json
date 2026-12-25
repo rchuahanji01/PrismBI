@@ -1,0 +1,29 @@
+{
+  "name": "Daily Branch Account & Balance Summary",
+  "description": "Summary of active corporate accounts and current balances grouped by branch and region.",
+  "default_format": "EXCEL",
+  "template_config": {
+    "title": "Daily Branch Account & Balance Summary",
+    "subtitle": "Core Banking Operations — MIS Reporting",
+    "footer": "Confidential — Internal Banking Operations Use Only",
+    "currency_columns": ["current_balance"],
+    "date_columns": [],
+    "totals_columns": ["current_balance"],
+    "pdf_orientation": "landscape",
+    "column_mappings": {
+      "branch_code": "Branch Code",
+      "branch_name": "Branch Name",
+      "region": "Region",
+      "account_id": "Account ID",
+      "customer_name": "Customer Name",
+      "account_type": "Account Type",
+      "currency": "CCY",
+      "current_balance": "Current Balance",
+      "status": "Status"
+    }
+  },
+  "validation_rules": [
+    { "type": "NOT_EMPTY", "message": "Account balance dataset cannot be empty" },
+    { "type": "MIN_ROWS", "value": 1 }
+  ]
+}
